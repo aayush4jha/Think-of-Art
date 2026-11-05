@@ -1,0 +1,9 @@
+<!doctype html><html><body style="margin:0;padding:0;background:#f1eee8">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f1eee8"><tr><td align="center" style="padding:32px 16px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fbfaf7;border:1px solid #e4dfd5">
+<tr><td style="padding:28px 36px;border-bottom:1px solid #e4dfd5;font:500 22px/1 Georgia,serif;color:#1b1a18">Think Of Art</td></tr>
+<tr><td style="padding:36px 36px 12px;font:400 28px/1.25 Georgia,serif;color:#1b1a18">Reset your password</td></tr>
+<tr><td style="padding:0 36px 24px;font:400 15px/1.65 Helvetica,Arial,sans-serif;color:#3d3a35">We received a request to reset the password for {{ .Email }}. This link expires in one hour.</td></tr>
+<tr><td style="padding:0 36px 32px"><a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=recovery&next=/reset-password" style="display:inline-block;background:#1b1a18;color:#faf8f4;text-decoration:none;font:500 14px/1 Helvetica,Arial,sans-serif;letter-spacing:.04em;padding:15px 28px;border-radius:2px">Choose a new password</a></td></tr>
+<tr><td style="padding:20px 36px 28px;border-top:1px solid #e4dfd5;font:400 12px/1.6 Helvetica,Arial,sans-serif;color:#6f6a62">If you didn't request this, you can safely ignore this email.</td></tr>
+</table></td></tr></table></body></html>
